@@ -63,7 +63,7 @@ mongoose.connect("mongodb://127.0.0.1:27017/authDB", {
 // };
 
 // Example usage
-sendNotification(deviceToken, "Hello!", "This is a test notification.");
+// sendNotification(deviceToken, "Hello!", "This is a test notification.");
 // Dummy route test
 app.get("/", (req, res) => {
   console.log("🔥 Root route hit!");
