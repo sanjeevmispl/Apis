@@ -1,13 +1,13 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const path = require("path");
-const admin = require("firebase-admin");
+// const admin = require("firebase-admin");
 
 // Load your Firebase service account key with update
 
-admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount),
-});
+// admin.initializeApp({
+//   credential: admin.credential.cert(serviceAccount),
+// });
 const authMiddleware = require('./middleware/authMiddleware')
 const signupValidatorMiddleware = require('./middleware/signupValidator')
 
@@ -28,7 +28,7 @@ mongoose.connect("mongodb://127.0.0.1:27017/authDB", {
 })
 .then(() => console.log("✅ MongoDB Connected"))
 .catch(err => console.error("❌ MongoDB Error:", err));
-const deviceToken = "fdXSkzvJS8eTRl_2B3OYA5:APA91bFGltHl0ZVB8Auhjhyg3YMvMgngdGVB8kEMQgYBsAndc375Hv-P4EKuD-x3PMh0MdsfZbGMvV1ufS-fJuek-EOrKzhONxqoXUNQkAR4KRdXnXNx1F8"; // Replace with actual token from mobile
+// const deviceToken = "fdXSkzvJS8eTRl_2B3OYA5:APA91bFGltHl0ZVB8Auhjhyg3YMvMgngdGVB8kEMQgYBsAndc375Hv-P4EKuD-x3PMh0MdsfZbGMvV1ufS-fJuek-EOrKzhONxqoXUNQkAR4KRdXnXNx1F8"; // Replace with actual token from mobile
 
 // const message = {
 //   notification: {
