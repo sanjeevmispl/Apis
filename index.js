@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const path = require("path");
 const admin = require("firebase-admin");
 
-// Load your Firebase service account key
+// Load your Firebase service account key with update
 
 admin.initializeApp({
   credential: admin.credential.cert(serviceAccount),
